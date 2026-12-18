@@ -24,6 +24,17 @@
   },
   "education": [
     {
+      "institution": "University of Alberta",
+      "location": "Alberta, Canada",
+      "url": "https://www.ualberta.ca/en/engineering/electrical-computer-engineering/index.html",
+      "area": "Soft Robotics, Surgical robotics",
+      "studyType": "PhD",
+      "startDate": "2027-05-01",
+      "endDate": "",
+      "score": "",
+      "courses": ""
+    },
+    {
       "institution": "The Hong Kong Polytechnic University",
       "location": "Hong Kong",
       "url": "https://www.polyu.edu.hk",
@@ -214,17 +225,26 @@
   ],
   "volunteer": [
     {
-      "organization": "ASU MARGIN Lab",
-      "location": "",
-      "position": "Researcher",
-      "url": "https://marginlab.github.io/",
-      "startDate": "2025-03",
+      "organization": "Embodied Intelligence Conference 2027",
+      "location": "Online",
+      "position": "Workshop & Breakout Session Committee",
+      "url": "https://embodied-intelligence.org/",
+      "startDate": "2026-11",
       "endDate": "",
       "summary": "",
       "highlights": [
-        "Served as a student organizer for the 2nd International Workshop on the Evolving Landscape of Surgical Robotics (ELSR 2026): Surgical Autonomy for Today and Tomorrow at IROS 2026",
-        "Contributing to lab projects focused on soft robotics, mechatronics, and robot manipulation",
-        "Maintaining the lab website"
+        "Served as a student organizer for the Embodied Intelligence Conference 2027, taking place online from 31 March to 2 April 2027"]
+    },
+    {
+      "organization": "ELSR 2026 at IROS 2026",
+      "location": "Online",
+      "position": "WOrkshop Student Organizer",
+      "url": "https://sites.google.com/view/iros-elsr-2026/",
+      "startDate": "2026-06",
+      "endDate": "2026-10",
+      "summary": "",
+      "highlights": [
+        "Served as a student organizer for the 2nd International Workshop on the Evolving Landscape of Surgical Robotics (ELSR 2026): Surgical Autonomy for Today and Tomorrow at IROS 2026"
       ]
     },
     {
